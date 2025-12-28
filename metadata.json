@@ -1,0 +1,7 @@
+{
+  "name": "Rex Plumbing WaaS Engine",
+  "description": "A high-converting, mobile-first local service website generator for Rex Plumbing in Pasadena, TX, optimized for phone-call lead generation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
